@@ -3,6 +3,8 @@
 A simple and responsive **Random Quote Generator** built with **HTML**, **CSS**, **Bootstrap 5** and **vanilla JavaScript**.  
 The app shows a new quote on button click and can also change quotes automatically every 10 seconds.
 
+🔗 **Live Demo:** https://aman-choudhary-99.github.io/Random-Quote-Generator/
+
 ---
 
 ## ✨ Features
